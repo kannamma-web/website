@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Filter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Products</h1></header>
+
+  <section>
+    <label>Filter by Category: 
+      <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All</option>
+        <option value="tech">Tech</option>
+        <option value="fashion">Fashion</option>
+      </select>
+    </label>
+
+    <label>Sort by: 
+      <select id="sortOption" onchange="filterProducts()">
+        <option value="rating">Rating</option>
+        <option value="price">Price</option>
+      </select>
+    </label>
+  </section>
+
+  <div id="productList" class="cards"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
